@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="loader">
+    💜
+</div>
+
+<div class="calculator">
+
+    <div class="theme-switcher">
+
+        <button class="theme lavender-theme"
+                data-theme="lavender"
+                title="Lavender">
+            💜
+        </button>
+
+        <button class="theme pink-theme"
+                data-theme="pink"
+                title="Pink">
+            🌸
+        </button>
+
+        <button class="theme mint-theme"
+                data-theme="mint"
+                title="Mint">
+            💚
+        </button>
+
+        <button class="theme blue-theme"
+                data-theme="blue"
+                title="Sky Blue">
+            💙
+        </button>
+
+    </div>
+    
+
+    <input type="text" id="display" readonly placeholder="0">
+
+    <div class="buttons">
+
+        <!-- Row 1 -->
+        <button class="green">AC</button>
+        <button class="green">⌫</button>
+        <button class="green">%</button>
+        <button class="pink">÷</button>
+
+        <!-- Row 2 -->
+        <button class="yellow">7</button>
+        <button class="yellow">8</button>
+        <button class="yellow">9</button>
+        <button class="pink">×</button>
+
+        <!-- Row 3 -->
+        <button class="yellow">4</button>
+        <button class="yellow">5</button>
+        <button class="yellow">6</button>
+        <button class="pink">-</button>
+
+        <!-- Row 4 -->
+        <button class="purple">1</button>
+        <button class="purple">2</button>
+        <button class="purple">3</button>
+        <button class="pink">+</button>
+
+        <!-- Row 5 -->
+        <button class="purple zero">0</button>
+        <button class="purple">.</button>
+        <button class="lavender equal">=</button>
+
+    </div>
+
+</div>
+
+<audio id="clickSound" src="click.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>

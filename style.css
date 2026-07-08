@@ -1,0 +1,928 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #F6EEFF 0%,
+        #FDE7F3 35%,
+        #FFF6D8 70%,
+        #E8F5FF 100%
+    );
+}
+
+/* Floating Background */
+
+body::before{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:#DCCBFF;
+    border-radius:50%;
+    top:-120px;
+    left:-120px;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:#FFD6E8;
+    border-radius:50%;
+    bottom:-120px;
+    right:-120px;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+/* Calculator */
+
+.calculator{
+
+    position:relative;
+
+    width:370px;
+
+    padding:25px;
+
+    border-radius:35px;
+
+    background:linear-gradient(145deg,#FFDCEB,#F6D0E4);
+
+    border:3px solid rgba(255,255,255,.45);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:
+
+    18px 18px 40px rgba(0,0,0,.18),
+
+    -10px -10px 25px rgba(255,255,255,.8),
+
+    inset 2px 2px 5px rgba(255,255,255,.8),
+
+    inset -3px -3px 8px rgba(0,0,0,.08);
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+/* Top Shine */
+
+.calculator::before{
+
+content:"";
+
+position:absolute;
+
+top:12px;
+
+left:20px;
+
+width:160px;
+
+height:10px;
+
+background:rgba(255,255,255,.5);
+
+border-radius:20px;
+
+}
+
+/* Display */
+
+#display{
+
+width:100%;
+
+height:90px;
+
+border:none;
+
+outline:none;
+
+border-radius:22px;
+
+background:linear-gradient(145deg,#333,#1E1E1E);
+
+color:white;
+
+font-size:34px;
+
+font-weight:600;
+
+padding:20px;
+
+text-align:right;
+
+margin-bottom:22px;
+
+letter-spacing:2px;
+
+box-shadow:
+
+inset 5px 5px 10px rgba(0,0,0,.5),
+
+inset -2px -2px 5px rgba(255,255,255,.08);
+
+}
+
+/* Buttons Grid */
+
+.buttons{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:15px;
+
+}
+
+/* ==========================
+   BUTTON STYLE
+========================== */
+
+button{
+    height:70px;
+    border:none;
+    outline:none;
+    border-radius:50%;
+    font-size:22px;
+    font-weight:600;
+    cursor:pointer;
+    color:#444;
+
+    background:linear-gradient(145deg,#FFFFFF,#F1F1F1);
+
+    box-shadow:
+        6px 6px 14px rgba(0,0,0,.18),
+        -4px -4px 10px rgba(255,255,255,.9);
+
+    transition:all .25s ease;
+}
+
+/* Hover */
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:
+        8px 8px 18px rgba(0,0,0,.20),
+        -5px -5px 12px rgba(255,255,255,.9);
+
+}
+
+/* Click */
+
+button:active{
+
+    transform:scale(.94);
+
+    box-shadow:
+        inset 4px 4px 8px rgba(0,0,0,.18),
+        inset -3px -3px 8px rgba(255,255,255,.8);
+
+}
+
+/* ==========================
+   COLORS
+========================== */
+
+.green{
+
+    background:linear-gradient(145deg,#D9F7C8,#BFEAA7);
+
+}
+
+.yellow{
+
+    background:linear-gradient(145deg,#FFF7C8,#FFE58C);
+
+}
+
+.purple{
+
+    background:linear-gradient(145deg,#EFE4FF,#D9C2FF);
+
+}
+
+.pink{
+
+    background:linear-gradient(145deg,#FFDCEC,#FFC4DD);
+
+}
+
+.orange{
+
+    background:linear-gradient(145deg,#FFB37A,#FF9255);
+
+    color:white;
+
+}
+
+.lavender{
+
+    background:linear-gradient(145deg,#B58DFF,#8E68F5);
+
+    color:white;
+
+}
+
+/* ==========================
+   SPECIAL BUTTONS
+========================== */
+
+.zero{
+
+    grid-column:span 2;
+
+    width:100%;
+
+    border-radius:40px;
+
+}
+
+.equal{
+
+    width:100%;
+
+    border-radius:35px;
+
+    font-size:28px;
+
+}
+
+/* Glow Hover */
+
+.lavender:hover{
+
+box-shadow:
+
+0 0 20px rgba(167,139,250,.7);
+
+}
+
+.orange:hover{
+
+box-shadow:
+
+0 0 18px rgba(255,140,70,.6);
+
+}
+
+.green:hover{
+
+box-shadow:
+
+0 0 18px rgba(170,230,150,.6);
+
+}
+
+.yellow:hover{
+
+box-shadow:
+
+0 0 18px rgba(255,230,100,.6);
+
+}
+
+.pink:hover{
+
+box-shadow:
+
+0 0 18px rgba(255,180,220,.6);
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:420px){
+
+.calculator{
+
+width:95%;
+
+padding:20px;
+
+}
+
+button{
+
+height:60px;
+
+font-size:20px;
+
+}
+
+#display{
+
+height:80px;
+
+font-size:30px;
+
+}
+
+}
+
+/* ==========================
+   PREMIUM FINISH
+========================== */
+
+/* Soft floating animation */
+.calculator{
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* Glossy shine */
+.calculator::after{
+    content:"";
+    position:absolute;
+    top:20px;
+    left:20px;
+    width:120px;
+    height:12px;
+    border-radius:20px;
+    background:rgba(255,255,255,.5);
+    filter:blur(2px);
+}
+
+/* Button shine */
+button::before{
+    content:"";
+    position:absolute;
+    top:8px;
+    left:10px;
+    width:60%;
+    height:25%;
+    border-radius:20px;
+    background:rgba(255,255,255,.45);
+}
+
+button{
+    position:relative;
+    overflow:hidden;
+}
+
+/* Ripple Effect */
+button::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:0;
+    border-radius:50%;
+    background:rgba(255,255,255,.35);
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    transition:.4s;
+}
+
+button:active::after{
+    width:140px;
+    height:140px;
+}
+
+/* Display placeholder */
+#display::placeholder{
+    color:#BDBDBD;
+}
+
+/* Display glow */
+#display{
+    text-shadow:0 0 8px rgba(255,255,255,.25);
+}
+
+/* Smooth transitions */
+*{
+    transition:.25s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    width:0;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.calculator{
+    transform:scale(.95);
+}
+
+}
+
+@media(max-width:480px){
+
+.calculator{
+    transform:scale(.90);
+}
+
+}
+
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#F8E8FF;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:70px;
+    z-index:9999;
+    animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+.loader-hide{
+    opacity:0;
+    visibility:hidden;
+    transition:.6s;
+}
+
+button{
+    position:relative;
+    overflow:hidden;
+}
+
+.ripple{
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:rgba(255,255,255,0.6);
+    border-radius:50%;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%) scale(0);
+    animation:ripple .5s linear;
+}
+
+@keyframes ripple{
+    to{
+        transform:translate(-50%,-50%) scale(8);
+        opacity:0;
+    }
+}
+
+/* ===========================
+   PREMIUM THEME SWITCHER
+=========================== */
+
+html{
+    transition:0.4s;
+}
+
+body{
+    transition:background .5s ease;
+}
+
+.calculator{
+    transition:all .5s ease;
+}
+
+button{
+    transition:
+        background .4s,
+        color .4s,
+        transform .2s,
+        box-shadow .4s;
+}
+
+#display{
+    transition:all .4s ease;
+}
+
+/* ===========================
+   4 THEME SWITCHER
+=========================== */
+
+.theme-switcher{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+.theme{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+    box-shadow:0 6px 12px rgba(0,0,0,.15);
+}
+
+.theme:hover{
+    transform:scale(1.15) rotate(10deg);
+}
+
+/* Theme Button Colors */
+
+.lavender-theme{
+    background:#B388FF;
+}
+
+.pink-theme{
+    background:#FF80AB;
+}
+
+.mint-theme{
+    background:#69F0AE;
+}
+
+.blue-theme{
+    background:#81D4FA;
+}
+
+/* ===========================
+      LAVENDER
+=========================== */
+
+body.lavender{
+    background:linear-gradient(135deg,#F5EEFF,#FFE7F3,#FFF6D8);
+}
+
+body.lavender .calculator{
+    background:#FADCEB;
+}
+
+/* ===========================
+         PINK
+=========================== */
+
+body.pink{
+    background:linear-gradient(135deg,#FFD6E8,#FFE8F2,#FFF3F8);
+}
+
+body.pink .calculator{
+    background:#FFD1E6;
+}
+
+/* ===========================
+         MINT
+=========================== */
+
+body.mint{
+    background:linear-gradient(135deg,#DDFCE7,#E9FFF2,#F7FFF9);
+}
+
+body.mint .calculator{
+    background:#D5F8E8;
+}
+
+/* ===========================
+       SKY BLUE
+=========================== */
+
+body.blue{
+    background:linear-gradient(135deg,#DDF4FF,#EEF9FF,#F8FDFF);
+}
+
+body.blue .calculator{
+    background:#D8F0FF;
+}
+
+/* Smooth Animation */
+
+body,
+.calculator,
+button,
+#display{
+    transition:.4s ease;
+}
+
+
+/* ===========================
+   PREMIUM THEME A
+   Lavender + Pink
+=========================== */
+
+/* ---------- Lavender ---------- */
+
+body.lavender{
+    background:linear-gradient(135deg,#E9DDFF,#F5EEFF,#FFF8FC);
+}
+
+body.lavender .calculator{
+    background:#F8F1FF;
+    border:2px solid #D8C4FF;
+    box-shadow:0 20px 45px rgba(170,140,255,.25);
+}
+
+body.lavender #display{
+    background:#2F2F2F;
+    color:#fff;
+}
+
+body.lavender .yellow{
+    background:#FFF4C9;
+}
+
+body.lavender .purple{
+    background:#E8D8FF;
+}
+
+body.lavender .green{
+    background:#D9F6C5;
+}
+
+body.lavender .pink{
+    background:#FFD9EA;
+}
+
+body.lavender .orange{
+    background:#FFA36C;
+    color:#fff;
+}
+
+body.lavender .lavender{
+    background:#A78BFA;
+    color:#fff;
+}
+
+/* ---------- Pink ---------- */
+
+body.pink{
+    background:linear-gradient(135deg,#FFD6E8,#FFEAF3,#FFF8FB);
+}
+
+body.pink .calculator{
+    background:#FFF1F7;
+    border:2px solid #FFBEDA;
+    box-shadow:0 20px 45px rgba(255,140,180,.25);
+}
+
+body.pink #display{
+    background:#3B2D34;
+    color:#fff;
+}
+
+body.pink .yellow{
+    background:#FFEAA8;
+}
+
+body.pink .purple{
+    background:#FFCCE5;
+}
+
+body.pink .green{
+    background:#CDEFCB;
+}
+
+body.pink .pink{
+    background:#FF98C8;
+    color:white;
+}
+
+body.pink .orange{
+    background:#FF8A5B;
+    color:white;
+}
+
+body.pink .lavender{
+    background:#D66BFF;
+    color:white;
+}
+
+
+/* ===========================
+   PREMIUM THEME B
+   Mint + Sky Blue
+=========================== */
+
+/* ---------- Mint Theme ---------- */
+
+body.mint{
+    background:linear-gradient(135deg,#DFFFEF,#ECFFF6,#F8FFFC);
+}
+
+body.mint .calculator{
+    background:#F2FFF8;
+    border:2px solid #B8F0D2;
+    box-shadow:0 20px 45px rgba(100,220,170,.25);
+}
+
+body.mint #display{
+    background:#263238;
+    color:#FFFFFF;
+}
+
+body.mint .yellow{
+    background:#FFF5B5;
+}
+
+body.mint .purple{
+    background:#D8E8FF;
+}
+
+body.mint .green{
+    background:#9EE8B8;
+}
+
+body.mint .pink{
+    background:#FFD8E8;
+}
+
+body.mint .orange{
+    background:#FFA55C;
+    color:white;
+}
+
+body.mint .lavender{
+    background:#57C785;
+    color:white;
+}
+
+
+/* ---------- Sky Blue Theme ---------- */
+
+body.blue{
+    background:linear-gradient(135deg,#DFF4FF,#ECF9FF,#F8FDFF);
+}
+
+body.blue .calculator{
+    background:#F2FAFF;
+    border:2px solid #B8E5FF;
+    box-shadow:0 20px 45px rgba(120,190,255,.25);
+}
+
+body.blue #display{
+    background:#263238;
+    color:#FFFFFF;
+}
+
+body.blue .yellow{
+    background:#FFF6B0;
+}
+
+body.blue .purple{
+    background:#D8E4FF;
+}
+
+body.blue .green{
+    background:#C8F5E2;
+}
+
+body.blue .pink{
+    background:#FFD8EC;
+}
+
+body.blue .orange{
+    background:#FFAA66;
+    color:white;
+}
+
+body.blue .lavender{
+    background:#64B5F6;
+    color:white;
+}
+
+
+/* ===========================
+   PREMIUM THEME C
+   Shadows • Ripple • Hover
+=========================== */
+
+/* Smooth Animation */
+body,
+.calculator,
+button,
+#display{
+    transition:0.4s ease;
+}
+
+/* Calculator Shadow */
+
+body.lavender .calculator{
+    box-shadow:0 18px 40px rgba(167,139,250,.25);
+}
+
+body.pink .calculator{
+    box-shadow:0 18px 40px rgba(255,105,180,.25);
+}
+
+body.mint .calculator{
+    box-shadow:0 18px 40px rgba(0,200,120,.22);
+}
+
+body.blue .calculator{
+    box-shadow:0 18px 40px rgba(0,160,255,.22);
+}
+
+/* Display Glow */
+
+body.lavender #display{
+    box-shadow:0 0 15px rgba(167,139,250,.25);
+}
+
+body.pink #display{
+    box-shadow:0 0 15px rgba(255,105,180,.25);
+}
+
+body.mint #display{
+    box-shadow:0 0 15px rgba(0,200,120,.25);
+}
+
+body.blue #display{
+    box-shadow:0 0 15px rgba(0,160,255,.25);
+}
+
+/* Button Hover */
+
+button:hover{
+    transform:translateY(-4px) scale(1.06);
+}
+
+/* Theme Hover Glow */
+
+body.lavender button:hover{
+    box-shadow:0 0 18px rgba(167,139,250,.45);
+}
+
+body.pink button:hover{
+    box-shadow:0 0 18px rgba(255,105,180,.45);
+}
+
+body.mint button:hover{
+    box-shadow:0 0 18px rgba(0,200,120,.45);
+}
+
+body.blue button:hover{
+    box-shadow:0 0 18px rgba(0,160,255,.45);
+}
+
+/* Ripple */
+
+.ripple{
+    position:absolute;
+    border-radius:50%;
+    transform:translate(-50%,-50%) scale(0);
+    animation:ripple .5s linear;
+}
+
+body.lavender .ripple{
+    background:rgba(167,139,250,.35);
+}
+
+body.pink .ripple{
+    background:rgba(255,105,180,.35);
+}
+
+body.mint .ripple{
+    background:rgba(0,200,120,.35);
+}
+
+body.blue .ripple{
+    background:rgba(0,160,255,.35);
+}
+
+@keyframes ripple{
+    to{
+        transform:translate(-50%,-50%) scale(8);
+        opacity:0;
+    }
+}
